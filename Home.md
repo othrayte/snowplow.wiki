@@ -16,11 +16,10 @@ SnowPlow requires some initial configuration before it will detect unit tests.
  1. Add a `.plow` file to the build output folder or a parent folder of the build.
     E.g. myproject.plow
  2. Add a configuration line similar to the following. Containers not listed will be skipped.
-
 ```xml
 <Configuration>
 	<Binary file="MyProjectTests.exe" enable="true"/>
 	<Binary file="MyProject.exe" enable="false"/>
 </Configuration>
 ```
- 3. SnowPlow is used from the Unit Test Explorer in VisualStudio, for more details see https://msdn.microsoft.com/en-us/library/hh270865.aspx.
+SnowPlow is used from the Unit Test Explorer in VisualStudio, for more details see https://msdn.microsoft.com/en-us/library/hh270865.aspx.
