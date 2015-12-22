@@ -1,4 +1,4 @@
-# SnowPlow User Manual
+# SnowPlow
 SnowPlow is an extension for VisualStudio that allows unit tests written using [igloo](http://igloo-testing.org/) to be run without leaving the IDE.
 
 ## How do I get SnowPlow?
@@ -23,3 +23,14 @@ SnowPlow requires some initial configuration before it will detect unit tests.
 </Configuration>
 ```
 SnowPlow is used from the Unit Test Explorer in VisualStudio, for more details see https://msdn.microsoft.com/en-us/library/hh270865.aspx.
+
+## My tests require a modified PATH / environment variables, help?
+Enviroment variables can be modified per test container using the following syntax.
+```xml
+<Configuration>
+	<Binary file="MyFinickyProjectTests.exe" enable="true">
+		<EnvVar name="PATH" value="%SPECIAL_DIR%\bin;%PATH%"/>
+	</Binary>
+</Configuration>
+```
+
